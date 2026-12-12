@@ -1,0 +1,4 @@
+
+@echo off
+"C:\Users\imust\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe" "%~dp0MusicBridge.pyw"
+if errorlevel 1 pause
